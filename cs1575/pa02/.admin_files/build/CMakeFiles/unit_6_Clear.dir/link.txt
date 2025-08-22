@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/unit_6_Clear.dir/home/ys/Code/School-Code/cs1575/pa02/unit_tests/unit_6_Clear.cpp.o -o unit_6_Clear 

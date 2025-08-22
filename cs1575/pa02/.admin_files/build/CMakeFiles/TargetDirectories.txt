@@ -1,0 +1,13 @@
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_10_AssignOp.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_11_CopyConstructor.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_1_Size.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_2_Capacity.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_3_Front.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_4_Back.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_5_At.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_6_Clear.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_7_Insert.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_8_Erase.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/unit_9_Find.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/edit_cache.dir
+/home/ys/Code/School-Code/cs1575/pa02/.admin_files/build/CMakeFiles/rebuild_cache.dir

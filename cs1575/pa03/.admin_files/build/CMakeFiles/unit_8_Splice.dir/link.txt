@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/unit_8_Splice.dir/home/ys/Code/School-Code/cs1575/pa03/unit_tests/unit_8_Splice.cpp.o -o unit_8_Splice 

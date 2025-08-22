@@ -1,0 +1,11 @@
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_0_Insert.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_1_Erase.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_2_Clear.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_3_AssignOp.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_4_CopyConstructor.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_5_Find.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_6_Assign.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_7_Reverse.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/unit_8_Splice.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/edit_cache.dir
+/home/ys/Code/School-Code/cs1575/pa03/.admin_files/build/CMakeFiles/rebuild_cache.dir

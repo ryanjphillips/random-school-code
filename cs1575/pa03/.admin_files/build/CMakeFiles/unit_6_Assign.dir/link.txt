@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/unit_6_Assign.dir/home/ys/Code/School-Code/cs1575/pa03/unit_tests/unit_6_Assign.cpp.o -o unit_6_Assign 

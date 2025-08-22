@@ -1,0 +1,355 @@
+[   124.819] 
+X.Org X Server 1.21.1.14
+X Protocol Version 11, Revision 0
+[   124.819] Current Operating System: Linux aurora 6.12.1-arch1-1 #1 SMP PREEMPT_DYNAMIC Fri, 22 Nov 2024 16:04:27 +0000 x86_64
+[   124.819] Kernel command line: initrd=\initramfs-linux.img root=UUID="bb66fe0f-8254-4e04-ae89-a07411791863" rw video=2560x1440 nvidia-drm.modset=1 nvidia-drm.fbdev=1
+[   124.819]  
+[   124.819] Current version of pixman: 0.44.0
+[   124.819] 	Before reporting problems, check http://wiki.x.org
+	to make sure that you have the latest version.
+[   124.819] Markers: (--) probed, (**) from config file, (==) default setting,
+	(++) from command line, (!!) notice, (II) informational,
+	(WW) warning, (EE) error, (NI) not implemented, (??) unknown.
+[   124.819] (++) Log file: ".xorgxrdp.10.log", Time: Wed Nov 27 19:44:16 2024
+[   124.819] (++) Using config file: "/etc/X11/xrdp/xorg.conf"
+[   124.819] (==) Using system config directory "/usr/share/X11/xorg.conf.d"
+[   124.820] (**) Option "defaultserverlayout" "X11 Server"
+[   124.820] (**) ServerLayout "X11 Server"
+[   124.820] (**) |-->Screen "Screen (xrdpdev)" (0)
+[   124.820] (**) |   |-->Monitor "Monitor"
+[   124.820] (**) |   |-->Device "Video Card (xrdpdev)"
+[   124.820] (**) |-->Input Device "xrdpMouse"
+[   124.820] (**) |-->Input Device "xrdpKeyboard"
+[   124.820] (**) Option "DontVTSwitch" "on"
+[   124.821] (**) Option "AutoAddDevices" "off"
+[   124.821] (**) Option "AutoAddGPU" "off"
+[   124.821] (**) Allowing byte-swapped clients
+[   124.821] (**) Not automatically adding devices
+[   124.821] (==) Automatically enabling devices
+[   124.821] (**) Not automatically adding GPU devices
+[   124.821] (==) Automatically binding GPU devices
+[   124.821] (==) Max clients allowed: 256, resource mask: 0x1fffff
+[   124.821] (WW) The directory "/usr/share/fonts/misc" does not exist.
+[   124.821] 	Entry deleted from font path.
+[   124.821] (WW) The directory "/usr/share/fonts/TTF" does not exist.
+[   124.821] 	Entry deleted from font path.
+[   124.821] (WW) The directory "/usr/share/fonts/OTF" does not exist.
+[   124.821] 	Entry deleted from font path.
+[   124.821] (WW) The directory "/usr/share/fonts/Type1" does not exist.
+[   124.821] 	Entry deleted from font path.
+[   124.821] (WW) The directory "/usr/share/fonts/100dpi" does not exist.
+[   124.821] 	Entry deleted from font path.
+[   124.821] (WW) The directory "/usr/share/fonts/75dpi" does not exist.
+[   124.821] 	Entry deleted from font path.
+[   124.821] (==) FontPath set to:
+	
+[   124.821] (==) ModulePath set to "/usr/lib/xorg/modules"
+[   124.821] (II) Module ABI versions:
+[   124.821] 	X.Org ANSI C Emulation: 0.4
+[   124.821] 	X.Org Video Driver: 25.2
+[   124.821] 	X.Org XInput driver : 24.4
+[   124.821] 	X.Org Server Extension : 10.0
+[   124.822] (--) using VT number 2
+
+[   124.822] (II) systemd-logind: logind integration requires -keeptty and -keeptty was not provided, disabling logind integration
+[   124.823] (II) xfree86: Adding drm device (/dev/dri/card1)
+[   124.823] (II) Platform probe for /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+[   124.826] (--) PCI:*(1@0:0:0) 10de:2786:1462:5138 rev 161, Mem @ 0x84000000/16777216, 0x4000000000/17179869184, 0x4400000000/33554432, I/O @ 0x00005000/128, BIOS @ 0x????????/524288
+[   124.827] (WW) Open ACPI failed (/var/run/acpid.socket) (No such file or directory)
+[   124.827] (II) "glx" will be loaded. This was enabled by default and also specified in the config file.
+[   124.827] (II) LoadModule: "dbe"
+[   124.827] (II) Module "dbe" already built-in
+[   124.827] (II) LoadModule: "ddc"
+[   124.827] (II) Module "ddc" already built-in
+[   124.827] (II) LoadModule: "extmod"
+[   124.827] (II) Module "extmod" already built-in
+[   124.827] (II) LoadModule: "glx"
+[   124.827] (II) Loading /usr/lib/xorg/modules/extensions/libglx.so
+[   124.828] (II) Module glx: vendor="X.Org Foundation"
+[   124.828] 	compiled for 1.21.1.14, module version = 1.0.0
+[   124.828] 	ABI class: X.Org Server Extension, version 10.0
+[   124.828] (II) LoadModule: "int10"
+[   124.828] (II) Loading /usr/lib/xorg/modules/libint10.so
+[   124.829] (II) Module int10: vendor="X.Org Foundation"
+[   124.829] 	compiled for 1.21.1.14, module version = 1.0.0
+[   124.829] 	ABI class: X.Org Video Driver, version 25.2
+[   124.829] (II) LoadModule: "record"
+[   124.829] (II) Module "record" already built-in
+[   124.829] (II) LoadModule: "vbe"
+[   124.829] (II) Loading /usr/lib/xorg/modules/libint10.so
+[   124.829] (II) Module int10: vendor="X.Org Foundation"
+[   124.829] 	compiled for 1.21.1.14, module version = 1.0.0
+[   124.829] 	ABI class: X.Org Video Driver, version 25.2
+[   124.829] (II) LoadModule: "xorgxrdp"
+[   124.829] (II) Loading /usr/lib/xorg/modules/libxorgxrdp.so
+[   124.829] (II) Module XORGXRDP: vendor="X.Org Foundation"
+[   124.829] 	compiled for 1.21.1.14, module version = 0.10.2
+[   124.829] 	ABI class: X.Org Video Driver, version 25.2
+[   124.829] xorgxrdpSetup:
+[   124.829] (II) LoadModule: "fb"
+[   124.829] (II) Module "fb" already built-in
+[   124.829] (II) LoadModule: "xrdpdev"
+[   124.829] (II) Loading /usr/lib/xorg/modules/drivers/xrdpdev_drv.so
+[   124.829] (II) Module XRDPDEV: vendor="X.Org Foundation"
+[   124.829] 	compiled for 1.21.1.14, module version = 0.10.2
+[   124.829] 	ABI class: X.Org Video Driver, version 25.2
+[   124.829] xrdpdevSetup:
+[   124.829] (II) LoadModule: "xrdpmouse"
+[   124.829] (II) Loading /usr/lib/xorg/modules/input/xrdpmouse_drv.so
+[   124.830] (II) Module XRDPMOUSE: vendor="X.Org Foundation"
+[   124.830] 	compiled for 1.21.1.14, module version = 0.10.2
+[   124.830] 	Module class: X.Org XInput Driver
+[   124.830] 	ABI class: X.Org XInput driver, version 24.4
+[   124.830] rdpmousePlug:
+[   124.830] (II) LoadModule: "xrdpkeyb"
+[   124.830] (II) Loading /usr/lib/xorg/modules/input/xrdpkeyb_drv.so
+[   124.830] (II) Module XRDPKEYB: vendor="X.Org Foundation"
+[   124.830] 	compiled for 1.21.1.14, module version = 0.10.2
+[   124.830] 	Module class: X.Org XInput Driver
+[   124.830] 	ABI class: X.Org XInput driver, version 24.4
+[   124.830] rdpkeybPlug:
+[   124.830] rdpIdentify:
+[   124.830] (II) XRDPDEV: driver for xrdp: XRDPDEV
+[   124.830] rdpDriverFunc: op 10
+[   124.830] (WW) Falling back to old probe method for XRDPDEV
+[   124.830] rdpProbe:
+[   124.830] (II) Loading sub module "fb"
+[   124.830] (II) LoadModule: "fb"
+[   124.830] (II) Module "fb" already built-in
+[   124.830] (II) XRDPDEV(0): using default device
+[   124.830] (WW) VGA arbiter: cannot open kernel arbiter, no multi-card support
+[   124.830] rdpPreInit:
+[   124.830] (**) XRDPDEV(0): Depth 24, (--) framebuffer bpp 32
+[   124.830] (==) XRDPDEV(0): RGB weight 888
+[   124.830] (==) XRDPDEV(0): Using gamma correction (1.0, 1.0, 1.0)
+[   124.830] (==) XRDPDEV(0): Default visual is TrueColor
+[   124.830] (==) XRDPDEV(0): DPI set to (96, 96)
+[   124.830] (II) XRDPDEV(0): 	mode "640x480" ok
+[   124.830] (II) XRDPDEV(0): 	mode "800x600" ok
+[   124.830] (II) XRDPDEV(0): Virtual size is 800x600 (pitch 800)
+[   124.830] (**) XRDPDEV(0):  Default mode "800x600": 36.0 MHz (scaled from 0.0 MHz), 35.2 kHz, 56.2 Hz
+[   124.830] (II) XRDPDEV(0): Modeline "800x600"x0.0   36.00  800 824 896 1024  600 601 603 625 +hsync +vsync (35.2 kHz d)
+[   124.830] rdpScreenInit: virtualX 800 virtualY 600 rgbBits 8 depth 24
+[   124.830] rdpScreenInit: pfbMemory bytes 1920000
+[   124.830] rdpScreenInit: pfbMemory 0x7e771bae9010
+[   124.830] rdpSimdInit: assigning yuv functions
+[   124.830] rdpSimdInit: cpuid ax 1 cx 0 return ax 0x00090672 bx 0x08800800 cx 0x7ffafbff dx 0xbfebfbff
+[   124.830] rdpSimdInit: sse2 amd64 yuv functions assigned
+[   124.830] (==) XRDPDEV(0): Backing store enabled
+[   124.830] rdpClientConInit: disconnect idle session after [0] sec
+[   124.830] rdpClientConInit: kill disconnected [0] timeout [0] sec
+[   124.830] rdpXvInit: depth 24
+[   124.830] rdpScreenInit: out
+[   124.830] (II) Initializing extension Generic Event Extension
+[   124.831] (II) Initializing extension SHAPE
+[   124.831] (II) Initializing extension MIT-SHM
+[   124.831] (II) Initializing extension XInputExtension
+[   124.831] (II) Initializing extension XTEST
+[   124.831] (II) Initializing extension BIG-REQUESTS
+[   124.831] (II) Initializing extension SYNC
+[   124.831] (II) Initializing extension XKEYBOARD
+[   124.832] (II) Initializing extension XC-MISC
+[   124.832] (II) Initializing extension SECURITY
+[   124.832] (II) Initializing extension XFIXES
+[   124.832] (II) Initializing extension RENDER
+[   124.832] (II) Initializing extension RANDR
+[   124.832] (II) Initializing extension COMPOSITE
+[   124.832] (II) Initializing extension DAMAGE
+[   124.832] (II) Initializing extension MIT-SCREEN-SAVER
+[   124.832] (II) Initializing extension DOUBLE-BUFFER
+[   124.832] (II) Initializing extension RECORD
+[   124.832] (II) Initializing extension DPMS
+[   124.832] (II) Initializing extension Present
+[   124.833] (II) Initializing extension DRI3
+[   124.833] (II) Initializing extension X-Resource
+[   124.833] (II) Initializing extension XVideo
+[   124.833] (II) Initializing extension XVideo-MotionCompensation
+[   124.833] (II) Initializing extension GLX
+[   124.833] (II) AIGLX: Screen 0 is not DRI2 capable
+[   124.924] (II) IGLX: Loaded and initialized swrast
+[   124.924] (II) GLX: Initialized DRISWRAST GL provider for screen 0
+[   124.924] (II) Initializing extension XFree86-VidModeExtension
+[   124.924] (II) Initializing extension XFree86-DGA
+[   124.924] (II) Initializing extension XFree86-DRI
+[   124.924] (II) Initializing extension DRI2
+[   124.924] rdpCreateScreenResources:
+[   124.952] (II) Using input driver 'XRDPMOUSE' for 'xrdpMouse'
+[   124.952] (**) Option "CorePointer"
+[   124.952] (**) xrdpMouse: always reports core events
+[   124.952] rdpmousePreInit: drv 0x64c4c829c440 info 0x64c4c83cace0, flags 0x0
+[   124.952] (II) XINPUT: Adding extended input device "xrdpMouse" (type: Mouse, id 6)
+[   124.952] rdpmouseControl: what 0
+[   124.952] rdpmouseDeviceInit:
+[   124.952] rdpmouseCtrl:
+[   124.952] rdpRegisterInputCallback: type 1 proc 0x7e771cd7c390
+[   124.952] (**) xrdpMouse: (accel) keeping acceleration scheme 1
+[   124.952] (**) xrdpMouse: (accel) acceleration profile 0
+[   124.952] (**) xrdpMouse: (accel) acceleration factor: 2.000
+[   124.952] (**) xrdpMouse: (accel) acceleration threshold: 4
+[   124.952] rdpmouseControl: what 1
+[   124.952] rdpmouseDeviceOn:
+[   124.952] (II) Using input driver 'XRDPKEYB' for 'xrdpKeyboard'
+[   124.952] (**) Option "CoreKeyboard"
+[   124.952] (**) xrdpKeyboard: always reports core events
+[   124.952] rdpkeybPreInit: drv 0x64c4c829c3f0 info 0x64c4c83a5860, flags 0x0
+[   124.952] (II) XINPUT: Adding extended input device "xrdpKeyboard" (type: Keyboard, id 7)
+[   124.952] rdpkeybControl: what 0
+[   124.952] rdpkeybDeviceInit:
+[   124.960] rdpkeybChangeKeyboardControl:
+[   124.960] rdpkeybChangeKeyboardControl: autoRepeat on
+[   124.960] rdpRegisterInputCallback: type 0 proc 0x7e771cd77c50
+[   124.960] rdpkeybControl: what 1
+[   124.960] rdpkeybDeviceOn:
+[   124.977] (II) config/udev: Adding input device Power Button (/dev/input/event2)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.977] (II) config/udev: Adding input device Power Button (/dev/input/event1)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.977] (II) config/udev: Adding input device Sleep Button (/dev/input/event0)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.977] (II) config/udev: Adding drm device (/dev/dri/card1)
+[   124.977] (II) xfree86: Adding drm device (/dev/dri/card1)
+[   124.977] (II) Platform probe for /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0/drm/card1
+[   124.977] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=3 (/dev/input/event14)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.977] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=7 (/dev/input/event15)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.977] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=8 (/dev/input/event16)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.977] (II) config/udev: Adding input device HDA NVidia HDMI/DP,pcm=9 (/dev/input/event17)
+[   124.977] (II) AutoAddDevices is off - not adding device.
+[   124.978] (II) config/udev: Adding input device audio-technica AT2020USB+ Consumer Control (/dev/input/event3)
+[   124.978] (II) AutoAddDevices is off - not adding device.
+[   124.978] (II) config/udev: Adding input device Razer Razer BlackWidow Ultimate 2016 (/dev/input/event7)
+[   124.978] (II) AutoAddDevices is off - not adding device.
+[   124.978] (II) config/udev: Adding input device Razer Razer BlackWidow Ultimate 2016 (/dev/input/event9)
+[   124.978] (II) AutoAddDevices is off - not adding device.
+[   124.978] (II) config/udev: Adding input device Razer Razer BlackWidow Ultimate 2016 Keyboard (/dev/input/event8)
+[   124.978] (II) AutoAddDevices is off - not adding device.
+[   124.978] (II) config/udev: Adding input device Razer Razer BlackWidow Ultimate 2016 (/dev/input/event10)
+[   124.978] (II) AutoAddDevices is off - not adding device.
+[   124.979] (II) config/udev: Adding input device Razer Razer BlackWidow Ultimate 2016 (/dev/input/mouse1)
+[   124.979] (II) AutoAddDevices is off - not adding device.
+[   124.979] (II) config/udev: Adding input device SteelSeries Sensei Raw Gaming Mouse (/dev/input/event4)
+[   124.979] (II) AutoAddDevices is off - not adding device.
+[   124.979] (II) config/udev: Adding input device SteelSeries Sensei Raw Gaming Mouse (/dev/input/mouse0)
+[   124.979] (II) AutoAddDevices is off - not adding device.
+[   124.979] (II) config/udev: Adding input device SteelSeries Sensei Raw Gaming Mouse (/dev/input/event5)
+[   124.979] (II) AutoAddDevices is off - not adding device.
+[   124.979] (II) config/udev: Adding input device SteelSeries Sensei Raw Gaming Mouse (/dev/input/event6)
+[   124.979] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Rear Mic (/dev/input/event18)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Front Mic (/dev/input/event19)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Line (/dev/input/event20)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Line Out Front (/dev/input/event21)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Line Out Surround (/dev/input/event22)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Line Out CLFE (/dev/input/event23)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device HDA Intel PCH Front Headphone (/dev/input/event24)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device Asus WMI hotkeys (/dev/input/event13)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device Eee PC WMI hotkeys (/dev/input/event12)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.980] (II) config/udev: Adding input device PC Speaker (/dev/input/event11)
+[   124.980] (II) AutoAddDevices is off - not adding device.
+[   124.982] rdpDeferredRandR:
+[   124.982] rdpResizeSession: width 1024 height 768
+[   124.982]   calling RRScreenSizeSet
+[   124.982] rdpRRScreenSetSize: width 1024 height 768 mmWidth 271 mmHeight 203
+[   124.982] rdpRRGetInfo:
+[   124.982]   screen resized to 1024x768
+[   124.983]   RRScreenSizeSet ok 1
+[   124.983] rdpResizeSession: width 588 height 448
+[   124.983]   calling RRScreenSizeSet
+[   124.983] rdpRRScreenSetSize: width 588 height 448 mmWidth 156 mmHeight 119
+[   124.983] rdpRRGetInfo:
+[   124.983]   screen resized to 588x448
+[   124.983]   RRScreenSizeSet ok 1
+[   124.983] rdpRRSetRdpOutputs: numCrtcs 0 numOutputs 0 monitorCount 0
+[   124.983] rdpRRSetRdpOutputs: update output 0 left 0 top 0 width 588 height 448
+[   124.983] rdpRRConnectOutput:
+[   125.060] rdpInDeferredRepeatCallback:
+[   125.060] rdpkeybChangeKeyboardControl:
+[   125.060] rdpkeybChangeKeyboardControl: autoRepeat off
+[   125.803] rdpRRGetInfo:
+[   125.868] rdpClientConGotConnection:
+[   125.868] rdpClientConGotConnection: g_sck_accept ok new_sck 9
+[   125.868] rdpClientConGetConnection: idle_disconnect_timeout set to non-positive value, idle timer turned off
+[   125.868] rdpAddClientConToDev: adding first clientCon 0x64c4c8558fd0
+[   125.874] rdpClientConProcessMsgVersion: version 0 0 0 1
+[   125.874] rdpClientConProcessMsgClientInput: invalidate x 0 y 0 cx 588 cy 448
+[   125.874] KbdSync: toggling num lock
+[   125.874] rdpkeybChangeKeyboardControl:
+[   125.874] rdpkeybChangeKeyboardControl: autoRepeat off
+[   125.880] rdpClientConProcessMsgClientInfo:
+[   125.880]   got client info bytes 7192
+[   125.880]   jpeg support 0
+[   125.880]   offscreen support 0
+[   125.880]   offscreen size 0
+[   125.880]   offscreen entries 0
+[   125.880] rdpClientConProcessMsgClientInfo: got RFX capture
+[   125.881]   cap_width 640 cap_height 448
+[   125.881] rdpClientConAllocateSharedMemory: shmemfd 19 shmemptr 0x7e771bba6000 bytes 1146880
+[   125.881]   client can not do multimon
+[   125.881] rdpRRSetRdpOutputs: numCrtcs 1 numOutputs 1 monitorCount 0
+[   125.881] rdpRRSetRdpOutputs: update output 0 left 0 top 0 width 588 height 448
+[   125.881] rdpRRConnectOutput:
+[   125.881]   client can not do offscreen to offscreen blits
+[   125.881]   client can do new(color) cursor
+[   125.881] rdpLoadLayout: keylayout 0x00000409 variant  display 10
+[   125.881] rdpkeybChangeKeyboardControl:
+[   125.881] rdpkeybChangeKeyboardControl: autoRepeat on
+[   125.882] rdpkeybChangeKeyboardControl:
+[   125.882] rdpkeybChangeKeyboardControl: autoRepeat on
+[   125.887] rdpCapture2: resize the crc list was 0 now 70
+[   125.981] rdpInDeferredRepeatCallback:
+[   125.981] rdpkeybChangeKeyboardControl:
+[   125.981] rdpkeybChangeKeyboardControl: autoRepeat off
+[   125.982] rdpInDeferredRepeatCallback:
+[   125.982] rdpkeybChangeKeyboardControl:
+[   125.982] rdpkeybChangeKeyboardControl: autoRepeat off
+[   158.313] KbdSync: toggling num lock
+[   158.313] rdpkeybChangeKeyboardControl:
+[   158.313] rdpkeybChangeKeyboardControl: autoRepeat off
+[   158.314] rdpkeybChangeKeyboardControl:
+[   158.314] rdpkeybChangeKeyboardControl: autoRepeat off
+[   375.253] rdpkeybChangeKeyboardControl:
+[   375.253] rdpkeybChangeKeyboardControl: autoRepeat on
+[   375.253] rdpkeybChangeKeyboardControl:
+[   375.253] rdpkeybChangeKeyboardControl: autoRepeat on
+[   375.258] rdpRRGetInfo:
+[   375.353] rdpInDeferredRepeatCallback:
+[   375.353] rdpkeybChangeKeyboardControl:
+[   375.353] rdpkeybChangeKeyboardControl: autoRepeat off
+[   375.353] rdpInDeferredRepeatCallback:
+[   375.353] rdpkeybChangeKeyboardControl:
+[   375.353] rdpkeybChangeKeyboardControl: autoRepeat off
+[   375.458] rdpRRGetInfo:
+[   608.729] rdpClientConRecv: g_sck_recv failed(returned 0)
+[   608.729] rdpClientConRecvMsg: error
+[   608.729] rdpClientConCheck: rdpClientConGotData failed
+[   608.729] rdpClientConDisconnect:
+[   608.729] rdpRemoveClientConFromDev: removing clientCon 0x64c4c8558fd0
+[   622.766] rdpmouseControl: what 2
+[   622.766] rdpmouseDeviceOff:
+[   622.766] rdpkeybControl: what 2
+[   622.766] rdpkeybDeviceOff:
+[   622.766] xorgxrdpDamageDestroy:
+[   622.766] rdpkeybControl: what 3
+[   622.766] rdpkeybUnInit: drv 0x64c4c829c3f0 info 0x64c4c83a5860, flags 0x0
+[   622.766] rdpUnregisterInputCallback: proc 0x7e771cd77c50
+[   622.766] rdpmouseControl: what 3
+[   622.766] rdpmouseUnInit: drv 0x64c4c829c440 info 0x64c4c83cace0, flags 0x0
+[   622.766] rdpUnregisterInputCallback: proc 0x7e771cd7c390
+[   622.766] rdpCloseScreen:
+[   622.766] xorgxrdpDownDown:
+[   622.766] xorgxrdpDownDown: 1
+[   622.766] rdpClientConDeinit:
+[   622.766] rdpClientConDeinit: deleting file /var/run/xrdp/1000/xrdp_display_10
+[   622.767] rdpClientConDeinit: deleting file /var/run/xrdp/1000/xrdp_disconnect_display_10
+[   622.767] (II) Server terminated successfully (0). Closing log file.

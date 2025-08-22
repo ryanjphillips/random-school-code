@@ -1,0 +1,42 @@
+Booth's Algorithm
+q[n+1]	E	multiplicand	AC	multiplier	sequenceCounter
+		initial		000000	110111		6
+1	0	Sub Counter:1	000011
+		Right Shift	000000	111101		5
+1	1	Right Shift	000000	011110		4
+0	1	Add Counter:1	011101
+		Right Shift	000111	010111		3
+1	1	Right Shift	000011	101011		2
+1	1	Right Shift	000001	110101		1
+1	1	Right Shift	000000	111010		0
+
+Modified Booth's Algorithm
+q[n+1]	E	multiplicand	AC	multiplier	sequenceCounter
+		initial		000000	110111		3
+1	0	Sub Counter:1	000011
+		Right Shift	000000	111101		2
+1	1	Add Counter:1	111010
+		Right Shift	111110	101111		1
+1	0	Sub Counter:2	000001
+		Right Shift	000000	011011		0
+Booth's Algorithm
+q[n+1]	E	multiplicand	AC	multiplier	sequenceCounter
+		initial		000000	110111		6
+1	0	Sub Counter:1	100011
+		Right Shift	111000	111101		5
+1	1	Right Shift	111100	011110		4
+0	1	Add Counter:1	011001
+		Right Shift	000110	010111		3
+1	1	Right Shift	000011	001011		2
+1	1	Right Shift	000001	100101		1
+1	1	Right Shift	000000	110010		0
+
+Modified Booth's Algorithm
+q[n+1]	E	multiplicand	AC	multiplier	sequenceCounter
+		initial		000000	110111		3
+1	0	Sub Counter:1	100011
+		Right Shift	111000	111101		2
+1	1	Add Counter:1	110010
+		Right Shift	111100	101111		1
+1	0	Sub Counter:2	011111
+		Right Shift	000111	111011		0
